@@ -148,7 +148,7 @@ jobs:
           name: terraform-plan
           path: EKS-Terraform
 
-      - name: Terraform Destroy
+       - name: Terraform Apply
         working-directory: ${{ env.TF_WORKING_DIR }}
         run: 
               terraform apply -auto-approve tfplan
